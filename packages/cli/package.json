@@ -150,7 +150,7 @@
     "@lingo.dev/_sdk": "workspace:*",
     "@lingo.dev/_spec": "workspace:*",
     "@markdoc/markdoc": "0.5.4",
-    "@modelcontextprotocol/sdk": "1.22.0",
+    "@modelcontextprotocol/sdk": "1.26.0",
     "@openrouter/ai-sdk-provider": "6.0.0-alpha.1",
     "@paralleldrive/cuid2": "2.2.2",
     "@types/ejs": "3.1.5",
